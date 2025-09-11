@@ -1,12 +1,68 @@
-# React + Vite
+# 🍕 Fast React Pizza
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![React](https://img.shields.io/badge/Frontend-React-blue)](https://reactjs.org/)  
+[![Vite](https://img.shields.io/badge/Build-Tool-Vite-lightgrey)](https://vitejs.dev/)  
+[![Tailwind CSS](https://img.shields.io/badge/Styling-Tailwind-CSS-teal)](https://tailwindcss.com/)  
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-Currently, two official plugins are available:
+**Fast React Pizza** is a fast & minimal pizza ordering frontend app built with React + Vite + Tailwind. It’s made to demonstrate clean UI, responsive design, and modern frontend tooling with efficient performance.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🎯 Key Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Responsive user interface, optimized for mobile & desktop  
+- Pizza menu display (images, names, prices)  
+- Fast loading via Vite + optimized bundling  
+- Clean, modern styling with Tailwind CSS  
+- ESLint & Prettier setup to enforce code quality & consistency  
+- Build configuration for production ready output  
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Frontend Framework | React.js |
+| Build Tool | Vite |
+| Styling | Tailwind CSS |
+| Code quality tools | ESLint, Prettier |
+| Configs / util | PostCSS, etc. |
+
+---
+
+## 📂 Project Structure
+
+```bash
+
+
+```
+
+
+
+---
+
+## 🚀 Setup & Usage
+
+To get a local copy up and running:
+
+1. Clone the repository  
+   ```bash
+   git clone https://github.com/sandeepchandeliya/fast-react-pizza.git
+   cd fast-react-pizza
+   ```
+
+2. Install dependencies
+    ```bash
+    npm install
+    ```
+
+3. Start development server
+  ```bash
+    npm run dev
+  ```
+
+
+    
+  
