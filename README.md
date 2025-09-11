@@ -35,7 +35,58 @@
 ## 📂 Project Structure
 
 ```bash
-
+├── .gitignore
+├── README.md
+├── eslint.config.js
+├── index.html
+├── package-lock.json
+├── package.json
+├── postcss.config.js
+├── prettier.config.cjs
+├── public
+    └── vite.svg
+├── src
+    ├── App.jsx
+    ├── features
+    │   ├── cart
+    │   │   ├── Cart.jsx
+    │   │   ├── CartItem.jsx
+    │   │   ├── CartOverview.jsx
+    │   │   ├── DeleteItem.jsx
+    │   │   ├── EmptyCart.jsx
+    │   │   ├── UpdateItemQuantity.jsx
+    │   │   └── cartSlice.js
+    │   ├── menu
+    │   │   ├── Menu.jsx
+    │   │   └── MenuItem.jsx
+    │   ├── order
+    │   │   ├── CreateOrder.jsx
+    │   │   ├── Order.jsx
+    │   │   ├── OrderItem.jsx
+    │   │   ├── SearchOrder.jsx
+    │   │   └── UpdateOrder.jsx
+    │   └── user
+    │   │   ├── CreateUser.jsx
+    │   │   ├── Username.jsx
+    │   │   └── userSlice.js
+    ├── index.css
+    ├── main.jsx
+    ├── services
+    │   ├── apiGeocoding.js
+    │   └── apiRestaurant.js
+    ├── store.js
+    ├── ui
+    │   ├── AppLayout.jsx
+    │   ├── Button.jsx
+    │   ├── Error.jsx
+    │   ├── Header.jsx
+    │   ├── Home.jsx
+    │   ├── LinkButton.jsx
+    │   └── Loader.jsx
+    └── utils
+    │   └── helpers.js
+├── tailwind.config.js
+└── vite.config.js
 
 ```
 
