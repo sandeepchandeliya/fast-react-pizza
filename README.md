@@ -1,8 +1,8 @@
 # 🍕 Fast React Pizza
 
 [![React](https://img.shields.io/badge/Frontend-React-blue)](https://reactjs.org/)  
-[![Vite](https://img.shields.io/badge/Build-Tool-Vite-lightgrey)](https://vitejs.dev/)  
-[![Tailwind CSS](https://img.shields.io/badge/Styling-Tailwind-CSS-teal)](https://tailwindcss.com/)  
+[![Vite](https://img.shields.io/badge/Vite-Build%20Tool-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)  
+[![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-Styling-38B2AC?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 **Fast React Pizza** is a fast & minimal pizza ordering frontend app built with React + Vite + Tailwind. It’s made to demonstrate clean UI, responsive design, and modern frontend tooling with efficient performance.
